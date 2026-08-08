@@ -173,7 +173,7 @@ Healthcare-Analytics/
 
 ## Author
 
-**Randhir Kumar**
+**Anuj Kumar**
 
 B.Tech, Metallurgical & Materials Engineering/
 National Institute of Technology Jamshedpur
